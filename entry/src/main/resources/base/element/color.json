@@ -1,0 +1,72 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "primary_blue",
+      "value": "#007AFF"
+    },
+    {
+      "name": "text_primary",
+      "value": "#000000"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#666666"
+    },
+    {
+      "name": "text_hint",
+      "value": "#999999"
+    },
+    {
+      "name": "timer_ready",
+      "value": "#FF0000"
+    },
+    {
+      "name": "timer_go",
+      "value": "#00CC00"
+    },
+    {
+      "name": "timer_default",
+      "value": "#333333"
+    },
+    {
+      "name": "background_card",
+      "value": "#F5F5F5"
+    },
+    {
+      "name": "divider",
+      "value": "#E0E0E0"
+    },
+    {
+      "name": "tab_selected",
+      "value": "#007AFF"
+    },
+    {
+      "name": "tab_unselected",
+      "value": "#666666"
+    },
+    {
+      "name": "page_background",
+      "value": "#F5F5F5"
+    },
+    {
+      "name": "stat_card_bg",
+      "value": "#CCF5F5F5"
+    },
+    {
+      "name": "segment_bg",
+      "value": "#F0F0F0"
+    },
+    {
+      "name": "segment_selected_bg",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "dialog_bg",
+      "value": "#CCF5F5F5"
+    }
+  ]
+}

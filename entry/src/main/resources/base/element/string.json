@@ -1,0 +1,96 @@
+{
+  "string": [
+    {
+      "name": "bluetooth_permission_reason",
+      "value": "用于搜索和连接智能魔方，读取转动、状态与电量以进行智能计时"
+    },
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "CuTimer"
+    },
+    {
+      "name": "app_name",
+      "value": "CuTimer"
+    },
+    {
+      "name": "tab_records",
+      "value": "记录"
+    },
+    {
+      "name": "tab_timer",
+      "value": "计时"
+    },
+    {
+      "name": "tab_more",
+      "value": "更多"
+    },
+    {
+      "name": "no_records",
+      "value": "暂无记录"
+    },
+    {
+      "name": "best",
+      "value": "最佳"
+    },
+    {
+      "name": "average",
+      "value": "平均"
+    },
+    {
+      "name": "settings",
+      "value": "设置"
+    },
+    {
+      "name": "cube_type",
+      "value": "魔方类型"
+    },
+    {
+      "name": "clear_current",
+      "value": "清空当前类型记录"
+    },
+    {
+      "name": "clear_all",
+      "value": "清空所有记录"
+    },
+    {
+      "name": "confirm_clear",
+      "value": "确认清空"
+    },
+    {
+      "name": "confirm_clear_msg",
+      "value": "此操作不可撤销，确定要清空吗？"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "confirm",
+      "value": "确定"
+    },
+    {
+      "name": "version",
+      "value": "版本 1.0.0"
+    },
+    {
+      "name": "app_desc",
+      "value": "魔方计时器"
+    },
+    {
+      "name": "ready_hint",
+      "value": "长按开始"
+    },
+    {
+      "name": "scramble_hint",
+      "value": "打乱公式"
+    }
+  ]
+}

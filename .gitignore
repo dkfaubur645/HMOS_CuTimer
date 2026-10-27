@@ -1,0 +1,31 @@
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+# Local tools, previews, credentials and generated artifacts
+**/node_modules/
+**/oh_modules/
+**/.hvigor/
+**/.preview/
+/.qoder/
+/.codex/
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.p7b
+*.jks
+*.keystore
+.env
+.env.*
+# Installation packages are uploaded separately after explicit approval.
+/downloads/

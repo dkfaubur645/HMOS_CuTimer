@@ -1,0 +1,49 @@
+{
+  "reference": "https://github.com/afedotov/gan-web-bluetooth/blob/main/src/gan-cube-protocol.ts",
+  "description": "Synthetic fixed vectors independently verified against the upstream Gen2/3/4 drivers. Not captured from hardware. Modern frames deliberately set the two skipped bits to 11. Encrypted vectors use the standard GAN key with the example MAC below.",
+  "mac": "AA:BB:CC:DD:EE:FF",
+  "vectors": [
+    {
+      "generation": 2,
+      "solved": true,
+      "plain": "41f05397000002468acf13400000000000000000",
+      "encrypted": "adfe50bbadd265728c1ff0239a2dc39dbb69c4db",
+      "facelets": "UUUUUUUUURRRRRRRRRFFFFFFFFFDDDDDDDDDLLLLLLLLLBBBBBBBBB"
+    },
+    {
+      "generation": 2,
+      "solved": false,
+      "plain": "41f151f33128324770ce8b588800000000000000",
+      "encrypted": "e780fe3ee8250261011e9c38a510222bf5fcdded",
+      "facelets": "UUFUUFLLFUUURRRRRRFFRFFDFFDRRBDDBDDBLLDLLDLLDLBBUBBUBB"
+    },
+    {
+      "generation": 3,
+      "solved": true,
+      "plain": "55020e1f000539700018091a2b3c4d0000000000",
+      "encrypted": "0e3255a44622adeb9b0b1f0f22635a65b4f7e190",
+      "facelets": "UUUUUUUUURRRRRRRRRFFFFFFFFFDDDDDDDDDLLLLLLLLLBBBBBBBBB"
+    },
+    {
+      "generation": 3,
+      "solved": false,
+      "plain": "55020e1f00151f331298c91dc33a2d6220000000",
+      "encrypted": "216ba32201733f463ae9691cf1a54831b0d45a52",
+      "facelets": "UUFUUFLLFUUURRRRRRFFRFFDFFDRRBDDBDDBLLDLLDLLDLBBUBBUBB"
+    },
+    {
+      "generation": 4,
+      "solved": true,
+      "plain": "ed0e1f000539700018091a2b3c4d000000000000",
+      "encrypted": "08b12f2272452550d15d9a4a9ffd92fc790d7f6f",
+      "facelets": "UUUUUUUUURRRRRRRRRFFFFFFFFFDDDDDDDDDLLLLLLLLLBBBBBBBBB"
+    },
+    {
+      "generation": 4,
+      "solved": false,
+      "plain": "ed0e1f00151f331298c91dc33a2d622000000000",
+      "encrypted": "df516059169b49deeef2b222189c429ed11b4e5c",
+      "facelets": "UUFUUFLLFUUURRRRRRFFRFFDFFDRRBDDBDDBLLDLLDLLDLBBUBBUBB"
+    }
+  ]
+}
